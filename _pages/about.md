@@ -103,7 +103,7 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 
 <h2 id="other-interests"><span id="hobbies"><span id="hiking-experience"><span id="beyond-research">Other Interests</span></span></span></h2>
 
-Beyond research, I love exploring the mountains on foot. I’ve hiked along the **Wusun Ancient Trail** and the **Inca Trail**, through **Kanas**, near **Leduomanyin**, up **Mount Fuji**, and around **Mount Kailash**.
+Beyond research, I love exploring the mountains on foot. A few images linger — the high passes of the **Wusun Ancient Trail** and the worn stone steps of the **Inca Trail**, the forests of **Kanas** and the glacier below **Leduomanyin**, the path winding up **Mount Fuji** and the pilgrim trail circling **Mount Kailash**.
 
 ## Contact
 I’m always happy to hear about research ideas, potential collaborations, or a trail I shouldn’t miss. [Get in touch](mailto:xinyueluo99@gmail.com).
