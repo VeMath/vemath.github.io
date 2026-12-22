@@ -42,7 +42,7 @@ I completed my Ph.D. in Computational Mathematics at **Fudan University** in 202
 
 **Beyond First Divergence: Temporal Evaluation of Context Compression in Autoregressive Generation**<br>
 **Xinyue Luo**, Fei Yu<br>
-To appear in the **WSDM 2027 Companion Proceedings** ([LongSeek Workshop](https://longseek-workshop.github.io/wsdm2027/)).
+To appear in the **WSDM 2027 Companion Proceedings** (LongSeek Workshop).
 
 **[Inverse source problems with reduced interior data for a coupled reaction-diffusion system](https://doi.org/10.3934/ipi.2026050)**<br>
 **Xinyue Luo**, Masahiro Yamamoto, Jin Cheng<br>
@@ -101,15 +101,9 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 - **Best Poster Award**, Complex Systems Science and Applications, 2023
 - **First Place**, National Industrial and Financial Modeling Competition, 2021
 
-<h2 id="hiking-experience"><span id="beyond-research">Hiking Experience</span></h2>
+<h2 id="hobbies"><span id="hiking-experience"><span id="beyond-research">Hobbies</span></span></h2>
 
-- **Wusun Ancient Trail** · Tian Shan, Xinjiang · *6D5N*
-- **Kanas** · Altai Mountains, Xinjiang · *4D3N*
-- **Mount Fuji** · Japan · *Summited in a single push*
-- **Mount Kailash Kora** · Tibet · *40.4 mi (65 km)*
-- **Tre Cime di Lavaredo** · Dolomites, Italy
-- **Inca Trail** · Andes, Peru · *4D3N*
-- **Leduomanyin Trek** · Northern Gongga Range, Sichuan · *3D2N*
+Beyond research, I love exploring the mountains on foot. In Xinjiang, I spent six days on the Wusun Ancient Trail and four days hiking through Kanas. My other hikes include a three-day trek near Leduomanyin in Sichuan’s Gongga Range and four days on Peru’s Inca Trail. I’ve also climbed Mount Fuji in a single push and walked the 40-mile *kora* around Mount Kailash.
 
 ## Contact
 I’m always happy to hear about research ideas, potential collaborations, or a trail I shouldn’t miss. [Get in touch](mailto:xinyueluo99@gmail.com).
