@@ -101,11 +101,15 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 - **Best Poster Award**, Complex Systems Science and Applications, 2023
 - **First Place**, National Industrial and Financial Modeling Competition, 2021
 
-<h2 id="beyond-research">Beyond Research</h2>
+<h2 id="hiking-experience"><span id="beyond-research">Hiking Experience</span></h2>
 
-On **Mount Fuji**, I hiked to the summit. At **Mount Kailash**, my destination was the very spot where I started. I walked the *kora*, a full circuit around the mountain.
-
-I’ve also walked the **Inca Trail** in the Peruvian Andes and, half a world away, the **Wusun Ancient Trail** in Xinjiang’s Tian Shan.
+- **Wusun Ancient Trail** · Tian Shan, Xinjiang · *6D5N*
+- **Kanas** · Altai Mountains, Xinjiang · *4D3N*
+- **Mount Fuji** · Japan · *Summited in a single push*
+- **Mount Kailash Kora** · Tibet · *40.4 mi (65 km)*
+- **Tre Cime di Lavaredo** · Dolomites, Italy
+- **Inca Trail** · Andes, Peru · *4D3N*
+- **Leduomanyin Trek** · Northern Gongga Range, Sichuan · *3D2N*
 
 ## Contact
 I’m always happy to hear about research ideas, potential collaborations, or a trail I shouldn’t miss. [Get in touch](mailto:xinyueluo99@gmail.com).
