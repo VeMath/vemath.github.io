@@ -25,18 +25,18 @@ I completed my Ph.D. in Computational Mathematics at **Fudan University** in 202
 
 <h1 id="education">Education</h1>
 
-- **Fudan University**, Shanghai · Ph.D. in Computational Mathematics · *Sep 2021–Jun 2026*
-- **Shanghai University of Finance and Economics**, Shanghai · B.Sc. in Financial Mathematics · *Sep 2017–Jun 2021*
+- **Fudan University**, Shanghai · Ph.D. in Computational Mathematics · *2021–2026*
+- **Shanghai University of Finance and Economics**, Shanghai · B.Sc. in Financial Mathematics · *2017–2021*
 
 <span class="anchor" id="-internships"></span>
 
 <h1 id="experience">Experience</h1>
 
-- **Ant Group** · Senior Algorithm Engineer (LLM Research) · *Jul 2026–present*
+- **Ant Group** · Senior Algorithm Engineer (LLM Research) · *2026–present*
 - **Tianyan Capital** · Quant Research Intern · *2025*
-- **The Fields Institute for Research in Mathematical Sciences**, Toronto · Visiting Ph.D. Student and [Research Assistant](https://www.madslab.ca/author/xinyue-luo/) with [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ) · *May 2024–Apr 2025*
-- **MathWorks** · MATLAB Ambassador · *Mar 2022–Mar 2024*
-- **Ping An Technology** · NLP Research Intern · *Mar–Jun 2021*
+- **The Fields Institute for Research in Mathematical Sciences**, Toronto · Visiting Ph.D. Student and [Research Assistant](https://www.madslab.ca/author/xinyue-luo/) with [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ) · *2024–2025*
+- **MathWorks** · MATLAB Ambassador · *2022–2024*
+- **Ping An Technology** · NLP Research Intern · *2021*
 
 <h1 id="-publications">Publications</h1>
 
