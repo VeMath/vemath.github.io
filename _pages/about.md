@@ -67,8 +67,8 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 
 <h1 id="experience">Experience</h1>
 
-- **Ant Group** · Senior Algorithm Engineer · *Jul 2026–present*
-- **Ant Group**, Plan A Talent Programme · LLM Research Intern, Reinforcement Learning · *2025*
+- **Ant Group** · Senior Algorithm Engineer (LLM Research) · *Jul 2026–present*
+- **[Tianyan Capital](https://www.tianyancapital.com/en/index.html)** · Quant Research Intern · *2025*
 - **The Fields Institute for Research in Mathematical Sciences**, Toronto · Visiting Ph.D. Student and [Research Assistant](https://www.madslab.ca/author/xinyue-luo/) with [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ) · *May 2024–Apr 2025*
 - **MathWorks** · MATLAB Ambassador · *Mar 2022–Mar 2024*
 - **Ping An Technology** · NLP Research Intern · *Mar–Jun 2021*
