@@ -21,6 +21,23 @@ I am a **Senior Algorithm Engineer** at **Ant Group**. My research interests inc
 
 I completed my Ph.D. in Computational Mathematics at **Fudan University** in 2026, working with [Prof. Jin Cheng](https://scholar.google.com/citations?user=4NV9MPcAAAAJ) on inverse problems for partial differential equations.
 
+<span class="anchor" id="-educations"></span>
+
+<h1 id="education">Education</h1>
+
+- **Fudan University**, Shanghai · Ph.D. in Computational Mathematics · *Sep 2021–Jun 2026*
+- **Shanghai University of Finance and Economics**, Shanghai · B.Sc. in Financial Mathematics · *Sep 2017–Jun 2021*
+
+<span class="anchor" id="-internships"></span>
+
+<h1 id="experience">Experience</h1>
+
+- **Ant Group** · Senior Algorithm Engineer (LLM Research) · *Jul 2026–present*
+- **Tianyan Capital** · Quant Research Intern · *2025*
+- **The Fields Institute for Research in Mathematical Sciences**, Toronto · Visiting Ph.D. Student and [Research Assistant](https://www.madslab.ca/author/xinyue-luo/) with [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ) · *May 2024–Apr 2025*
+- **MathWorks** · MATLAB Ambassador · *Mar 2022–Mar 2024*
+- **Ping An Technology** · NLP Research Intern · *Mar–Jun 2021*
+
 <h1 id="-publications">Publications</h1>
 
 **Beyond First Divergence: Temporal Evaluation of Context Compression in Autoregressive Generation**<br>
@@ -63,23 +80,6 @@ Yue Yan, Yu Chen, Keji Liu, **Xinyue Luo**, Boxi Xu, Yu Jiang, Jin Cheng<br>
 Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Cheng, Wenbin Chen<br>
 *Quantitative Biology* **8** (2020), 325–335.
 
-<span class="anchor" id="-internships"></span>
-
-<h1 id="experience">Experience</h1>
-
-- **Ant Group** · Senior Algorithm Engineer (LLM Research) · *Jul 2026–present*
-- **Tianyan Capital** · Quant Research Intern · *2025*
-- **The Fields Institute for Research in Mathematical Sciences**, Toronto · Visiting Ph.D. Student and [Research Assistant](https://www.madslab.ca/author/xinyue-luo/) with [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ) · *May 2024–Apr 2025*
-- **MathWorks** · MATLAB Ambassador · *Mar 2022–Mar 2024*
-- **Ping An Technology** · NLP Research Intern · *Mar–Jun 2021*
-
-<span class="anchor" id="-educations"></span>
-
-<h1 id="education">Education</h1>
-
-- **Fudan University**, Shanghai · Ph.D. in Computational Mathematics · *Sep 2021–Jun 2026*
-- **Shanghai University of Finance and Economics**, Shanghai · B.Sc. in Financial Mathematics · *Sep 2017–Jun 2021*
-
 <h1 id="-conferences">Conferences</h1>
 
 - **Rethink Compression: Learn Mechanism from Data**, June 2024  
@@ -102,4 +102,4 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 - **First Place**, National Industrial and Financial Modeling Competition, 2021
 
 ## Contact
-If you are interested in my research or potential collaborations, feel free to reach out!
+Feel free to get in touch about research or potential collaborations. I’m also an avid hiker and always happy to trade trail recommendations.
