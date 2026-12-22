@@ -101,9 +101,9 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 - **Best Poster Award**, Complex Systems Science and Applications, 2023
 - **First Place**, National Industrial and Financial Modeling Competition, 2021
 
-<h2 id="hobbies"><span id="hiking-experience"><span id="beyond-research">Hobbies</span></span></h2>
+<h2 id="other-interests"><span id="hobbies"><span id="hiking-experience"><span id="beyond-research">Other Interests</span></span></span></h2>
 
-Beyond research, I love exploring the mountains on foot. In Xinjiang, I spent six days on the Wusun Ancient Trail and four days hiking through Kanas. My other hikes include a three-day trek near Leduomanyin in Sichuan’s Gongga Range and four days on Peru’s Inca Trail. I’ve also climbed Mount Fuji in a single push and walked the 40-mile *kora* around Mount Kailash.
+Beyond research, I love exploring the mountains on foot. I’ve hiked along the **Wusun Ancient Trail** and the **Inca Trail**, through **Kanas**, near **Leduomanyin**, up **Mount Fuji**, and around **Mount Kailash**.
 
 ## Contact
 I’m always happy to hear about research ideas, potential collaborations, or a trail I shouldn’t miss. [Get in touch](mailto:xinyueluo99@gmail.com).
