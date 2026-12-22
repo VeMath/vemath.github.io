@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Xinyue Luo is a Senior Algorithm Engineer at Ant Group. Research interests include large language model training and AI agents for finance."
 author_profile: true
 redirect_from: 
   - /about/
@@ -17,38 +17,53 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+I am a **Senior Algorithm Engineer** at **Ant Group**. My research interests include large language model training and AI agents for finance.
 
-I am a PhD candidate in Computational Mathematics at Fudan University, supervised by [Prof. Jin Cheng](https://scholar.google.com/citations?user=4NV9MPcAAAAJ). For the 2024-2025 academic year, I am visiting the Fields Institute for Research in Mathematical Sciences, working as a [research assistant](https://www.madslab.ca/author/xinyue-luo/) under the supervision of [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ). My research focuses on Large Language Models, and High Performance Computing. I have experiences in mathematical modeling, scientific computing, and machine learning applications in data-driven science.
+I completed my Ph.D. in Computational Mathematics at **Fudan University** in 2026, working with [Prof. Jin Cheng](https://scholar.google.com/citations?user=4NV9MPcAAAAJ) on inverse problems for partial differential equations.
 
-# 🔭 Research Area
-- **Large Language Models**: Reinforcement Learning, Training Acceleration
-- **AI for Science**: Equation Discovery, Dynamic Identification
-- **High Performance Computing**: Data Compression
+<h1 id="-publications">Selected Publications</h1>
 
-# 🎓 Educations
-- *2021.09 - 2026.06*, Ph.D. in Computational Mathematics, Fudan University, Shanghai, China.
-- *2024.05 - 2025.05*, Joint Doctoral Programme, The Fields Institute for Research in Mathematical Sciences, Toronto, Canada.
-- *2017.09 - 2021.06*, B.Sc. in Financial Mathematics, Shanghai University of Finance and Economics, Shanghai, China.
+**[MeLLoC: Lossless Compression with High-order Mechanism Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/dc2ccde7ee43e5719e08c68e848bd65a-Abstract.html)**<br>
+**Xinyue Luo**, Jin Cheng, Yu Chen<br>
+*Advances in Neural Information Processing Systems* 37 (**NeurIPS 2024**).
 
+**[Inverse source problems with reduced interior data for a coupled reaction-diffusion system](https://doi.org/10.3934/ipi.2026050)**<br>
+**Xinyue Luo**, Masahiro Yamamoto, Jin Cheng<br>
+*Inverse Problems and Imaging* **29** (2027), 227–246. Published online August 3, 2026.
 
-# 📝 Publications 
-- **Xinyue Luo**, Xuzhe Qian, Yu Chen, Huaxiong Huang, Jin Cheng. Reconstructing Dynamics from Steady Spatial Patterns with Partial Observations. *International Conference on Learning Representations(ICLR) Workshop XAI4Science*, 2025.
+**Beyond First Divergence: Temporal Evaluation of Context Compression in Autoregressive Generation**<br>
+**Xinyue Luo**, Fei Yu<br>
+To appear in the **WSDM 2027 Companion Proceedings** ([LongSeek Workshop](https://longseek-workshop.github.io/wsdm2027/)).
 
-- **Xinyue Luo**, Jin Cheng, Yu Chen. MeLLoC: Lossless Compression with High-order Mechanism Learning. *Conference on Neural Information Processing Systems(NeurIPS)*, 2024.  
+## Other Publications
 
-- **Xinyue Luo**, Yu Chen, Jin Cheng, Zhaoyi Sun. A Mechanism-Based Method for Image Inpainting. *Applied Mathematics Letters*, 2024.  
+- **Xinyue Luo**, Yu Chen, Jin Cheng, Zhaoyi Sun. [A mechanism-based method for image inpainting](https://doi.org/10.1016/j.aml.2024.109113). *Applied Mathematics Letters* **154** (2024), 109113.
+- **Xinyue Luo**, Jin Cheng, Zhaoyi Sun, Yu Chen. [Precision-preserving Compression of Scientific Data: Learn Mechanism from Data](https://doi.org/10.1109/DCC58796.2024.00089). *IEEE Data Compression Conference* (**DCC 2024**), 572.
+- **Xinyue Luo**, Xuzhe Qian, Yu Chen, Huaxiong Huang, Jin Cheng. Reconstructing Dynamics from Steady Spatial Patterns with Partial Observations. *XAI4Science Workshop at ICLR 2025*.
+- **Xinyue Luo**, Yu Chen. Parameter Identification of Vegetation Pattern Dynamic System. *Journal of Fudan University (Natural Science)*, 2022 (in Chinese).
+- **Xinyue Luo**, Nian Shao, Jin Cheng, Wenbin Chen. [Modeling the Trend of Outbreak of COVID-19 in the Diamond Princess Cruise Ship Based on a Time-delay Dynamic System](https://qxyy.cbpt.cnki.net/portal/journal/portal/client/paper/a1921dc2d119a71e4441334fe1ce8664). *Mathematical Modeling and Its Applications*, 2020.
+- Yue Yan, Yu Chen, Keji Liu, **Xinyue Luo**, Boxi Xu, Yu Jiang, Jin Cheng. [Modeling and prediction for the trend of outbreak of NCP based on a time-delay dynamic system](https://doi.org/10.1360/SSM-2020-0026). *Scientia Sinica Mathematica*, 2020.
+- Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Cheng, Wenbin Chen. [Multi-chain Fudan-CCDC model for COVID-19 — a revisit to Singapore’s case](https://doi.org/10.1007/s40484-020-0224-3). *Quantitative Biology* **8** (2020), 325–335.
 
-- **Xinyue Luo**, Jin Cheng, Zhaoyi Sun, Yu Chen. Precision-preserving Compression of Scientific Data: Learn Mechanism from Data. *2024 Data Compression Conference*, IEEE, 2024.  
+<span class="anchor" id="-internships"></span>
 
-- **Xinyue Luo**, Yu Chen. Parameter Identification of Vegetation Pattern Dynamic System. *Journal of Fudan University (Natural Science, in Chinese)*, 2022.  
+<h1 id="experience">Experience</h1>
 
-- **Xinyue Luo**, Nian Shao, Jin Cheng, Wenbin Chen. Modeling the Trend of Outbreak of COVID-19 in the Diamond Princess Cruise Ship Based on a Time-delay Dynamic System. *Mathematical Modeling and Its Applications*, 2020.  
+- **Ant Group** · Senior Algorithm Engineer · *Jul 2026–present*
+- **Ant Group**, Plan A Talent Programme · LLM Research Intern, Reinforcement Learning · *2025*
+- **The Fields Institute for Research in Mathematical Sciences**, Toronto · Visiting Ph.D. Student and [Research Assistant](https://www.madslab.ca/author/xinyue-luo/) with [Prof. Huaxiong Huang](https://scholar.google.com/citations?user=XwTQxgUAAAAJ) · *May 2024–Apr 2025*
+- **MathWorks** · MATLAB Ambassador · *Mar 2022–Mar 2024*
+- **Ping An Technology** · NLP Research Intern · *Mar–Jun 2021*
 
-- Yue Yan, Yu Chen, Keji Liu, **Xinyue Luo**, Boxi Xu, Yu Jiang, Jin Cheng. Modeling and Prediction for the Trend of Outbreak of NCP Based on A Time-delay Dynamic System. *Scientia Sinica Mathematica*, 2020.  
+<span class="anchor" id="-educations"></span>
 
-- Hanshuang Pan, Niao Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Lin Ye, Jin Cheng, Wenbin Chen. Multi‐Chain Fudan‐CCDC Model for COVID‐19: A Revisit to Singapore’s Case. *Quantitative Biology*, 2020.  
+<h1 id="education">Education</h1>
 
-# 💬 Conferences
+- **Fudan University**, Shanghai · Ph.D. in Computational Mathematics · *Sep 2021–Jun 2026*
+- **Shanghai University of Finance and Economics**, Shanghai · B.Sc. in Financial Mathematics · *Sep 2017–Jun 2021*
+
+<h1 id="-conferences">Conferences</h1>
+
 - **Rethink Compression: Learn Mechanism from Data**, June 2024  
   - *International Conference on Inverse Problems Theory & Computation – Poster Session*  
 - **A Mechanism-based Method for Image Inpainting**, Apr 2024  
@@ -61,7 +76,8 @@ I am a PhD candidate in Computational Mathematics at Fudan University, supervise
   - *Complex Systems Science and Applications – Poster Session*  
 
 
-# 🎖 Honors and Awards
+<h1 id="-honors-and-awards">Honors and Awards</h1>
+
 - **Scholar Award**, Conference on Neural Information Processing Systems (NeurIPS), 2024  
 - **Best Poster Award**, Complex Systems Science and Applications, 2023  
 - **First Place**, National Industrial and Financial Modeling Competition, 2021  
@@ -69,13 +85,8 @@ I am a PhD candidate in Computational Mathematics at Fudan University, supervise
 - **Second Prize**, National Mathematical Modeling Competition, 2018 & 2019  
 
 
-# 💻 Internships  
-- *2025.06 - now*, LLM research Intern (Reinforcement Learning), Ant Group(Plan A - Talent Programme).
-- *2022.03 - 2024.03*, MATLAB Ambassador, MathWorks. 
-- *2021.03 - 2021.06*, NLP Research Intern, Ping An Technology.
+<h1 id="-scholarships">Scholarships</h1>
 
-  
-# 🏅 Scholarships  
 - **National Scholarship** (Top 0.2%), 2024  
 - **Lu Zonglin Scholarship** (Top 5 University-wide), 2023  
 - **Fudan University Willingdon & Partners Named Scholarship**, 2022  
