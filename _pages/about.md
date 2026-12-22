@@ -101,5 +101,11 @@ Hanshuang Pan, Nian Shao, Yue Yan, **Xinyue Luo**, Shufen Wang, Ling Ye, Jin Che
 - **Best Poster Award**, Complex Systems Science and Applications, 2023
 - **First Place**, National Industrial and Financial Modeling Competition, 2021
 
+<h2 id="beyond-research">Beyond Research</h2>
+
+On **Mount Fuji**, I hiked to the summit. At **Mount Kailash**, my destination was the very spot where I started. I walked the *kora*, a full circuit around the mountain.
+
+I’ve also walked the **Inca Trail** in the Peruvian Andes and, half a world away, the **Wusun Ancient Trail** in Xinjiang’s Tian Shan.
+
 ## Contact
-Feel free to get in touch about research or potential collaborations. I’m also an avid hiker and always happy to trade trail recommendations.
+I’m always happy to hear about research ideas, potential collaborations, or a trail I shouldn’t miss. [Get in touch](mailto:xinyueluo99@gmail.com).
