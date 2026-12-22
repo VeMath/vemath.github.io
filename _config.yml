@@ -7,8 +7,8 @@
 
 # Site Settings
 title                    : "Xinyue Luo"
-description              : "Math PhD Candidate @Fudan | Research Assistant @Fields | Inverse Problems & AI4Sci "
-repository               : "VeMath/vemath.ithub.io"
+description              : "Senior Algorithm Engineer | Ph.D. in Computational Mathematics, Fudan University"
+repository               : "VeMath/vemath.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -23,8 +23,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Xinyue Luo"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Fudan University"
-  location         : "Shanghai, Toronto"
+  bio              : "Ant Group"
+  location         : "Shanghai, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=q25bqT4AAAAJ"
